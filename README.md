@@ -311,6 +311,12 @@ Sweeps rate incentive across $[-200, +400]$ bps at three burnout levels and rend
 
 The S-curve is the canonical RMBS prepay diagnostic: incentive monotonically lifts CPR until burnout damps the response. The plot here uses the fitted spline with burnout interactions; on synthetic data the OTM tail can wiggle slightly, which is noise rather than a shape violation.
 
+<div align="center">
+<img src="outputs/s_curve.png" alt="Prepay S-curve at three burnout levels" width="700"/>
+
+*Annualised CPR vs rate incentive (WAC - market 30Y) at burnout levels 0.0, 0.3, and 0.6. Burnout damps the peak response as cumulative in-the-money exposure accumulates.*
+</div>
+
 ---
 
 ### 10 - Scenario Ladder Heatmap
