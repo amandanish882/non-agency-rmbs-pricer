@@ -190,11 +190,11 @@ HW params: a=0.050  sigma=0.0080  r0=0.0351
 
 Loads Freddie + Fannie SF originations and monthly performance into a unified loan-month panel (or a 5,000-loan x 60-month synthetic panel if no local files are configured), then applies feature engineering:
 
-$$\text{rate\_incentive}_i^{(t)} = \text{WAC}_i - r_{30Y}^{(t)}$$
+$$\text{rate incentive}_i^{(t)} = \text{WAC}_i - r_{30Y}^{(t)}$$
 
-$$\text{burnout}_i^{(t)} = \frac{1}{w}\sum_{k=t-w}^{t}\mathbb{1}\big[\text{rate\_incentive}_i^{(k)} > 0\big]$$
+$$\text{burnout}_i^{(t)} = \frac{1}{w}\sum_{k=t-w}^{t}\mathbb{1}\big[\text{rate incentive}_i^{(k)} > 0\big]$$
 
-$$\text{refreshed\_LTV}_i^{(t)} = \text{LTV}_i^{(0)} \cdot \frac{\text{HPI}^{(0)}_{\text{state}(i)}}{\text{HPI}^{(t)}_{\text{state}(i)}} \cdot \frac{B_i^{(t)}}{B_i^{(0)}}$$
+$$\text{refreshed LTV}_i^{(t)} = \text{LTV}_i^{(0)} \cdot \frac{\text{HPI}^{(0)}_{\text{state}(i)}}{\text{HPI}^{(t)}_{\text{state}(i)}} \cdot \frac{B_i^{(t)}}{B_i^{(0)}}$$
 
 ```
 agency panel rows=300,000  unique loans=5,000
